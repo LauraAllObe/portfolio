@@ -2,7 +2,7 @@
 
 Contact:
 - Email: laura.builds.tech@gmail.com
-- Location: White Plains, NY 10601
+- Location: Poughkeepsie, NY 12601
 - Phone: (954) 348-8139
 - LinkedIn: https://www.linkedin.com/in/laura-a-lovelace/
 - GitHub: https://github.com/LauraAllObe
